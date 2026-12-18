@@ -1,0 +1,7 @@
+# Optional config keys for this row:
+#   studioPath: C:\Program Files\Bambu Studio\bambu-studio.exe
+#   jobDir: bambu-studio-jobs
+- insert:
+    - id: bambu-studio-agent
+      name: dsh-bambu-studio
+      config: {}

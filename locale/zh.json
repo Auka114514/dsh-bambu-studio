@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Bambu Studio 智能体",
+    "description": "让 AI 在本机切片、检查并打开 Bambu Studio 文件。先用 bambu_status 查看环境，用 bambu_presets 查找准确的配置名，用 bambu_slice 后台切片，用 bambu_inspect 检查结果，再用 bambu_open 把成品交给桌面端预览。切片调用本机已安装的 Bambu Studio 命令行，任务和预览保存在工作区。本插件不上传文件、不启动打印、不覆盖原工程，也不模拟任意界面点击；变换仅支持自动摆放、自动定向和旋转。需要本机已安装 Bambu Studio，以及 DeepSeek Harness 0.3.0-rc.3 或兼容版本。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

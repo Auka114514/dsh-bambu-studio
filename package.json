@@ -1,0 +1,55 @@
+{
+  "name": "dsh-bambu-studio",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness plugin that lets AI inspect, slice, and open Bambu Studio projects with the installed Bambu Studio CLI.",
+  "license": "MIT",
+  "type": "module",
+  "author": "Auka114514",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Auka114514/dsh-bambu-studio.git"
+  },
+  "homepage": "https://github.com/Auka114514/dsh-bambu-studio#readme",
+  "bugs": {
+    "url": "https://github.com/Auka114514/dsh-bambu-studio/issues"
+  },
+  "keywords": [
+    "bambu-studio",
+    "bambu-lab",
+    "deepseek-harness",
+    "dsh-plugin",
+    "3d-printing",
+    "slicer"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3",
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/archive.test.js test/jobs.test.js test/plugin.test.js test/presets.test.js test/live-studio.test.js",
+    "check": "node --test test/archive.test.js test/jobs.test.js test/plugin.test.js test/presets.test.js test/live-studio.test.js && node scripts/validate-package.mjs",
+    "test:studio": "node --test test/live-studio.test.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bambuagent-top" x1="9" y1="8" x2="19" y2="18" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8CE8D0"/>
+      <stop offset="1" stop-color="#42BDA3"/>
+    </linearGradient>
+    <linearGradient id="bambuagent-left" x1="8" y1="15" x2="15" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1F9C89"/>
+      <stop offset="1" stop-color="#147777"/>
+    </linearGradient>
+    <linearGradient id="bambuagent-right" x1="15" y1="18" x2="23" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#34BDA5"/>
+      <stop offset="1" stop-color="#1C8A84"/>
+    </linearGradient>
+    <linearGradient id="bambuagent-spark" x1="28.4" y1="5.6" x2="28.4" y2="13" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD36B"/>
+      <stop offset="1" stop-color="#F3973A"/>
+    </linearGradient>
+  </defs>
+  <path d="M14.5 8.2L23.2 13L14.5 17.8L5.8 13Z" fill="url(#bambuagent-top)"/>
+  <path d="M5.8 13L14.5 17.8V27.5L5.8 22.7Z" fill="url(#bambuagent-left)"/>
+  <path d="M14.5 17.8L23.2 13V22.7L14.5 27.5Z" fill="url(#bambuagent-right)"/>
+  <path d="M6.7 16L13.6 19.8M6.7 18.6L13.6 22.4M15.4 19.7L22.3 15.9M15.4 22.2L22.3 18.4" stroke="#FFFFFF" stroke-opacity=".36" stroke-width="1.05" stroke-linecap="round"/>
+  <path d="M14.5 8.2L23.2 13L14.5 17.8L5.8 13Z" stroke="#FFFFFF" stroke-opacity=".3" stroke-width=".8" stroke-linejoin="round"/>
+  <path d="M28.4 5.6C28.8 7.9 29.4 8.6 31.7 9.3C29.4 10 28.8 10.7 28.4 13C28 10.7 27.4 10 25.1 9.3C27.4 8.6 28 7.9 28.4 5.6Z" fill="url(#bambuagent-spark)"/>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Bambu Studio agent",
+    "description": "Lets the agent slice, inspect, and open Bambu Studio files on this computer. Start with bambu_status, find exact profiles with bambu_presets, slice with bambu_slice, review with bambu_inspect, and open the result in the desktop app with bambu_open. Slicing runs the installed Bambu Studio CLI locally and writes jobs and previews to the workspace. The plugin never uploads files, never starts a print, and never overwrites original projects. It does not automate arbitrary GUI clicks; transforms are limited to auto-orient, auto-arrange, and rotation. Requires Bambu Studio and DeepSeek Harness 0.3.0-rc.3 or a compatible release.",
+    "detail": "docs/DETAIL.md"
+  }
+}

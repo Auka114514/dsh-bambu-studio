@@ -1,0 +1,7 @@
+node_modules/
+.test-tmp/
+bambu-studio-jobs/
+*.tgz
+*.log
+.DS_Store
+Thumbs.db
